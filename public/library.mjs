@@ -1,0 +1,5 @@
+const KEY='sameframe-v3-library';export function readLibrary(){try{const data=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(data)?data.filter(x=>x&&typeof x.title==='string'):[]}catch{return []}}
+function write(items){try{localStorage.setItem(KEY,JSON.stringify(items.slice(0,60)));return true}catch{return false}}
+export function mediaKey(m){return m?.kind==='demo'?'demo':m?.kind==='bilibili'?`bili:${m.bvid||m.url||m.title}:${m.cid||m.page||''}`:m?.kind==='url'?`url:${m.url}`:m?.kind==='twin'?`twin:${m.fingerprint}`:m?.id?`other:${m.id}`:'';}
+export function record(m,position,{favorite=false,room=''}={}){if(!m||!Number.isFinite(position))return false;const key=mediaKey(m);if(!key)return false;const all=readLibrary(),old=all.find(x=>x.key===key);const item={key,title:String(m.title||'未命名影片').slice(0,120),kind:m.kind,position:Math.max(0,position),favorite:favorite||!!old?.favorite,room:/^[a-f0-9]{32}$/.test(room)?room:'',updated:Date.now()};return write([item,...all.filter(x=>x.key!==key)]);}
+export function forget(key){return write(readLibrary().filter(x=>x.key!==key));}

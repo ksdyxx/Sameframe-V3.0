@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {decideSync} from '../public/sync-policy.mjs';
+const base = {playing:true,delta:10,fresh:false,seeking:false,readyState:4,solo:false,now:9000,lastSeek:0};
+const decide = overrides=>decideSync({...base,...overrides});
+test('active seek defers even new commands until seek completes',()=>{assert.equal(decide({seeking:true,fresh:true}),'defer');});
+test('buffering and seek cooldown never issue repeated drift seeks',()=>{for(let now=100;now<4000;now+=560) assert.equal(decide({now}),'none');assert.equal(decide({readyState:2}),'none');assert.equal(decide({stalled:true}),'none');});
+test('explicit remote seek remains effective, including pause',()=>{assert.equal(decide({fresh:true,readyState:1,playing:false}),'seek');assert.equal(decide({fresh:true,delta:0}),'none');});
+test('solo playback rebases instead of jumping ahead',()=>{assert.equal(decide({solo:true}),'rebase');});
+test('dual viewers correct large drift, gently correct small drift',()=>{assert.equal(decide({}),'seek');assert.equal(decide({delta:.8}),'rate');assert.equal(decide({delta:.1}),'none');});

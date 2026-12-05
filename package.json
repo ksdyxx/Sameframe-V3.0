@@ -1,0 +1,1 @@
+{"name":"sameframe-v3","version":"3.0.0","private":true,"engines":{"node":">=22.13.0 <23"},"scripts":{"start":"node standalone/server.mjs","test":"node --test standalone/*check.mjs"}}

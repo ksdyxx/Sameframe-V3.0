@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: sameframe-v3
+    runtime: node
+    plan: free
+    buildCommand: npm install --ignore-scripts --no-audit --no-fund
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_DIR
+        value: /tmp/sameframe-data
+      - key: TRUST_HTTPS_PROXY
+        value: '0'

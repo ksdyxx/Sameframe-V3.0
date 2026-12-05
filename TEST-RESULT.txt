@@ -1,0 +1,239 @@
+TAP version 13
+# (node:1152) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 解析 BV、av、完整链接、分享文本、短链与分 P；拒绝外站跳转
+ok 1 - 解析 BV、av、完整链接、分享文本、短链与分 P；拒绝外站跳转
+  ---
+  duration_ms: 14.839293
+  type: 'test'
+  ...
+# Subtest: 拒绝试看片段、非 MP4、外站流和付费视频
+ok 2 - 拒绝试看片段、非 MP4、外站流和付费视频
+  ---
+  duration_ms: 4.145406
+  type: 'test'
+  ...
+# Subtest: 双人房间切换 B 站片源、分别取流、播放暂停跳播和旧片源拒绝
+ok 3 - 双人房间切换 B 站片源、分别取流、播放暂停跳播和旧片源拒绝
+  ---
+  duration_ms: 211.332227
+  type: 'test'
+  ...
+# Subtest: 画质请求和实际返回分离，默认1080P，拒绝非法选项
+ok 4 - 画质请求和实际返回分离，默认1080P，拒绝非法选项
+  ---
+  duration_ms: 1.415368
+  type: 'test'
+  ...
+# (node:1153) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: cast seats, authorization and offer/answer/ICE/request routing
+ok 5 - cast seats, authorization and offer/answer/ICE/request routing
+  ---
+  duration_ms: 15.342416
+  type: 'test'
+  ...
+# Subtest: cast leave and expire
+ok 6 - cast leave and expire
+  ---
+  duration_ms: 4.153317
+  type: 'test'
+  ...
+# Subtest: cast static entry and real HTTP create
+ok 7 - cast static entry and real HTTP create
+  ---
+  duration_ms: 86.941611
+  type: 'test'
+  ...
+# (node:1154) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 两个独立会话的观影、文件共享和离开重连
+    # Subtest: 座位上限与同会话重新加入
+    ok 1 - 座位上限与同会话重新加入
+      ---
+      duration_ms: 23.939824
+      type: 'test'
+      ...
+    # Subtest: 双方轮流播放、暂停和跳播，同时操作按修订号处理
+    ok 2 - 双方轮流播放、暂停和跳播，同时操作按修订号处理
+      ---
+      duration_ms: 73.760944
+      type: 'test'
+      ...
+    # Subtest: 在线视频地址与双端选片状态
+    ok 3 - 在线视频地址与双端选片状态
+      ---
+      duration_ms: 23.561567
+      type: 'test'
+      ...
+    # Subtest: 共享文件跨分片上传、字节校验、范围跳播与换片清理
+    ok 4 - 共享文件跨分片上传、字节校验、范围跳播与换片清理
+      ---
+      duration_ms: 406.428606
+      type: 'test'
+      ...
+    # Subtest: 取消未完成上传与离开后再入座
+    ok 5 - 取消未完成上传与离开后再入座
+      ---
+      duration_ms: 37.298262
+      type: 'test'
+      ...
+    1..5
+ok 8 - 两个独立会话的观影、文件共享和离开重连
+  ---
+  duration_ms: 643.960428
+  type: 'test'
+  ...
+# (node:1185) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: native DASH, 1080P floor, 4K selection and explicit fallback
+ok 9 - native DASH, 1080P floor, 4K selection and explicit fallback
+  ---
+  duration_ms: 16.446085
+  type: 'test'
+  ...
+# Subtest: credential forwarded only to fixed Bilibili API and never returned
+ok 10 - credential forwarded only to fixed Bilibili API and never returned
+  ---
+  duration_ms: 0.743448
+  type: 'test'
+  ...
+# Subtest: QR matrix, session isolation and logout
+ok 11 - QR matrix, session isolation and logout
+  ---
+  duration_ms: 29.672749
+  type: 'test'
+  ...
+# Subtest: SIDX time and byte offsets incl nonzero first_offset
+ok 12 - SIDX time and byte offsets incl nonzero first_offset
+  ---
+  duration_ms: 1.137038
+  type: 'test'
+  ...
+# Subtest: two seat independent HD stream requests, range relay and stale media
+ok 13 - two seat independent HD stream requests, range relay and stale media
+  ---
+  duration_ms: 142.907631
+  type: 'test'
+  ...
+# Subtest: all nine profiles have requested fps and resolution
+ok 14 - all nine profiles have requested fps and resolution
+  ---
+  duration_ms: 1.276079
+  type: 'test'
+  ...
+# Subtest: 60 fps gets higher ceilings without changing 30 fps
+ok 15 - 60 fps gets higher ceilings without changing 30 fps
+  ---
+  duration_ms: 0.509805
+  type: 'test'
+  ...
+# (node:1207) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: range relay verifies chunks and retries interrupted ranges without duplicating bytes
+ok 16 - range relay verifies chunks and retries interrupted ranges without duplicating bytes
+  ---
+  duration_ms: 55.694633
+  type: 'test'
+  ...
+# Subtest: suffix, open-ended, invalid and HEAD ranges
+ok 17 - suffix, open-ended, invalid and HEAD ranges
+  ---
+  duration_ms: 2.522509
+  type: 'test'
+  ...
+# Subtest: relay rejects CDN access restrictions and invalid range responses
+ok 18 - relay rejects CDN access restrictions and invalid range responses
+  ---
+  duration_ms: 1.756065
+  type: 'test'
+  ...
+# Subtest: detect frozen frames even when media time advances; ignore paused and hidden
+ok 19 - detect frozen frames even when media time advances; ignore paused and hidden
+  ---
+  duration_ms: 0.723189
+  type: 'test'
+  ...
+# Subtest: recovery is bounded and disabled in hidden tabs
+ok 20 - recovery is bounded and disabled in hidden tabs
+  ---
+  duration_ms: 0.177947
+  type: 'test'
+  ...
+# Subtest: real HTTP room relay URL, membership, and stale source invalidation
+ok 21 - real HTTP room relay URL, membership, and stale source invalidation
+  ---
+  duration_ms: 146.937458
+  type: 'test'
+  ...
+# Subtest: active seek defers even new commands until seek completes
+ok 22 - active seek defers even new commands until seek completes
+  ---
+  duration_ms: 0.788576
+  type: 'test'
+  ...
+# Subtest: buffering and seek cooldown never issue repeated drift seeks
+ok 23 - buffering and seek cooldown never issue repeated drift seeks
+  ---
+  duration_ms: 0.146429
+  type: 'test'
+  ...
+# Subtest: explicit remote seek remains effective, including pause
+ok 24 - explicit remote seek remains effective, including pause
+  ---
+  duration_ms: 0.20494
+  type: 'test'
+  ...
+# Subtest: solo playback rebases instead of jumping ahead
+ok 25 - solo playback rebases instead of jumping ahead
+  ---
+  duration_ms: 1.260644
+  type: 'test'
+  ...
+# Subtest: dual viewers correct large drift, gently correct small drift
+ok 26 - dual viewers correct large drift, gently correct small drift
+  ---
+  duration_ms: 0.213477
+  type: 'test'
+  ...
+# (node:1229) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: V3 home, room, cast, all icon files and modules are served
+ok 27 - V3 home, room, cast, all icon files and modules are served
+  ---
+  duration_ms: 210.992626
+  type: 'test'
+  ...
+# Subtest: room chat, reactions, rate limiting, permission and QR
+ok 28 - room chat, reactions, rate limiting, permission and QR
+  ---
+  duration_ms: 75.798557
+  type: 'test'
+  ...
+# Subtest: cast chat and voice use authenticated independent seats
+ok 29 - cast chat and voice use authenticated independent seats
+  ---
+  duration_ms: 20.900722
+  type: 'test'
+  ...
+# Subtest: voice opt-in, offer, answer, ICE, generation and leave
+ok 30 - voice opt-in, offer, answer, ICE, generation and leave
+  ---
+  duration_ms: 1.398405
+  type: 'test'
+  ...
+# Subtest: 2K profile extends existing independent frame rate selection
+ok 31 - 2K profile extends existing independent frame rate selection
+  ---
+  duration_ms: 0.144304
+  type: 'test'
+  ...
+1..31
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1227.95259
